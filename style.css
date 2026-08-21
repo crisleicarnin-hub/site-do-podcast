@@ -1,0 +1,2978 @@
+/* =========================================================
+   CIENTIFICANDO
+   REVISTA DIGITAL SOBRE A ÁGUA
+========================================================= */
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    color: #102a43;
+    background:
+        radial-gradient(
+            circle at 10% 10%,
+            rgba(83, 216, 255, 0.18),
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 90% 20%,
+            rgba(100, 89, 255, 0.15),
+            transparent 25%
+        ),
+        linear-gradient(
+            135deg,
+            #f4fcff 0%,
+            #eaf8ff 45%,
+            #f6f4ff 100%
+        );
+
+    overflow-x: hidden;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* =========================================================
+   VARIÁVEIS
+========================================================= */
+
+:root {
+
+    --blue-dark: #062a49;
+    --blue: #087ec4;
+    --blue-light: #37c7ff;
+
+    --cyan: #00d9ff;
+
+    --purple: #6848e8;
+    --purple-light: #9c7cff;
+
+    --green: #1ab78a;
+
+    --white: #ffffff;
+
+    --text: #102a43;
+    --text-light: #5b7287;
+
+    --glass: rgba(255, 255, 255, 0.68);
+
+    --shadow:
+        0 25px 70px rgba(5, 64, 105, 0.12);
+
+    --radius: 28px;
+}
+
+
+/* =========================================================
+   FUNDO DECORATIVO
+========================================================= */
+
+.background-decoration {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -2;
+    overflow: hidden;
+}
+
+.bubble {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(2px);
+    opacity: 0.5;
+}
+
+.bubble-1 {
+    width: 400px;
+    height: 400px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(0, 217, 255, 0.18),
+            transparent 70%
+        );
+
+    top: 10%;
+    left: -180px;
+}
+
+.bubble-2 {
+    width: 500px;
+    height: 500px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(104, 72, 232, 0.13),
+            transparent 70%
+        );
+
+    top: 45%;
+    right: -250px;
+}
+
+.bubble-3 {
+    width: 350px;
+    height: 350px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(26, 183, 138, 0.12),
+            transparent 70%
+        );
+
+    bottom: 10%;
+    left: 5%;
+}
+
+.bubble-4 {
+    width: 250px;
+    height: 250px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(55, 199, 255, 0.15),
+            transparent 70%
+        );
+
+    top: 25%;
+    right: 15%;
+}
+
+
+/* =========================================================
+   TOPBAR
+========================================================= */
+
+.topbar {
+    width: min(1400px, 92%);
+    margin: 20px auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 24px;
+
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, 0.8);
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 15px 40px rgba(4, 58, 95, 0.08);
+
+    position: relative;
+    z-index: 10;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-icon {
+    width: 44px;
+    height: 44px;
+
+    display: grid;
+    place-items: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #00bdf5,
+            #4367ff
+        );
+
+    border-radius: 13px;
+
+    font-size: 22px;
+
+    box-shadow:
+        0 8px 25px rgba(0, 174, 239, 0.28);
+}
+
+.brand strong {
+    display: block;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 15px;
+    letter-spacing: 2px;
+
+    color: var(--blue-dark);
+}
+
+.brand small {
+    display: block;
+
+    font-size: 10px;
+
+    letter-spacing: 1.5px;
+
+    color: #7390a5;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    font-size: 13px;
+    font-weight: 700;
+
+    color: #4c687d;
+
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--blue);
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+    width: min(1400px, 92%);
+    min-height: 720px;
+
+    margin: 30px auto 100px;
+
+    border-radius: 42px;
+
+    overflow: hidden;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            110deg,
+            rgba(2, 35, 64, 0.95),
+            rgba(2, 83, 127, 0.72),
+            rgba(0, 166, 203, 0.28)
+        ),
+        url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2000&q=90");
+
+    background-size: cover;
+    background-position: center;
+
+    box-shadow:
+        0 40px 100px rgba(3, 58, 92, 0.3);
+}
+
+.hero::after {
+    content: "";
+
+    position: absolute;
+
+    width: 600px;
+    height: 600px;
+
+    right: -220px;
+    bottom: -300px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(0, 218, 255, 0.42),
+            transparent 68%
+        );
+
+    filter: blur(10px);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(2, 28, 50, 0.88) 0%,
+            rgba(2, 51, 76, 0.58) 45%,
+            rgba(0, 0, 0, 0.05) 100%
+        );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    width: min(760px, 75%);
+
+    margin-left: 8%;
+}
+
+.edition {
+    display: inline-block;
+
+    color: #77e8ff;
+
+    font-size: 11px;
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 25px;
+
+    padding: 10px 15px;
+
+    border: 1px solid rgba(111, 235, 255, 0.35);
+
+    border-radius: 100px;
+
+    background: rgba(0, 211, 255, 0.08);
+}
+
+.hero h1 {
+    color: white;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: clamp(48px, 6vw, 88px);
+
+    line-height: 0.99;
+
+    letter-spacing: -4px;
+
+    margin-bottom: 30px;
+}
+
+.hero h1 span {
+    color: #56e0ff;
+
+    text-shadow:
+        0 0 30px rgba(52, 215, 255, 0.28);
+}
+
+.hero-subtitle {
+    max-width: 650px;
+
+    color: rgba(255, 255, 255, 0.8);
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 15px 23px;
+
+    border-radius: 100px;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    transition: 0.3s ease;
+}
+
+.btn-primary {
+    background: #54ddff;
+
+    color: #053454;
+
+    box-shadow:
+        0 10px 30px rgba(25, 212, 255, 0.25);
+}
+
+.btn-primary:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 15px 40px rgba(25, 212, 255, 0.4);
+}
+
+.btn-outline {
+    color: white;
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.btn-outline:hover {
+    background: white;
+    color: #053454;
+
+    transform: translateY(-4px);
+}
+
+.hero-badge {
+    position: absolute;
+
+    z-index: 4;
+
+    right: 55px;
+    top: 55px;
+
+    width: 110px;
+    height: 110px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    color: white;
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    background:
+        rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(15px);
+
+    transform: rotate(8deg);
+}
+
+.hero-badge span {
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+.hero-badge strong {
+    font-family: "Montserrat";
+
+    font-size: 35px;
+
+    line-height: 1;
+}
+
+.hero-badge small {
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+
+/* =========================================================
+   ABERTURA
+========================================================= */
+
+.opening {
+    width: min(1200px, 88%);
+
+    margin: 0 auto 130px;
+
+    display: grid;
+
+    grid-template-columns: 0.9fr 1.1fr;
+
+    gap: 70px;
+
+    align-items: center;
+}
+
+.opening-image {
+    position: relative;
+}
+
+.opening-image::before {
+    content: "";
+
+    position: absolute;
+
+    width: 120px;
+    height: 120px;
+
+    border-radius: 50%;
+
+    background: #5be4ff;
+
+    opacity: 0.25;
+
+    top: -30px;
+    left: -30px;
+
+    z-index: -1;
+}
+
+.opening-image img {
+    height: 520px;
+
+    border-radius: 35px;
+
+    box-shadow:
+        var(--shadow);
+}
+
+.section-label {
+    display: inline-block;
+
+    color: var(--blue);
+
+    font-size: 11px;
+
+    font-weight: 900;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 18px;
+}
+
+.opening h2,
+.section-heading h2,
+.intro-section h2,
+.scientist-content h2,
+.chemistry-section h2,
+.waste-content h2,
+.river-header h2,
+.school-content h2,
+.lab-title h2,
+.gallery-heading h2,
+.final-section h2,
+.manifesto h2 {
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: clamp(38px, 5vw, 65px);
+
+    line-height: 1.02;
+
+    letter-spacing: -3px;
+
+    color: var(--blue-dark);
+}
+
+.opening h2 {
+    margin-bottom: 30px;
+}
+
+.lead {
+    font-size: 20px;
+
+    line-height: 1.7;
+
+    color: #35566d;
+
+    margin-bottom: 25px;
+}
+
+.opening-text p {
+    line-height: 1.8;
+    color: var(--text-light);
+}
+
+.big-question {
+    font-family: "Montserrat";
+
+    font-size: 27px;
+
+    line-height: 1.25 !important;
+
+    margin: 25px 0;
+
+    color: var(--blue-dark) !important;
+}
+
+.big-question strong {
+    color: #00a9dc;
+}
+
+.sound-line {
+    margin-top: 35px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 5px;
+}
+
+.sound-line span {
+    display: block;
+
+    width: 6px;
+
+    height: 20px;
+
+    border-radius: 10px;
+
+    background: #4fdcff;
+
+    animation: sound 1.2s infinite ease-in-out;
+}
+
+.sound-line span:nth-child(2) {
+    animation-delay: 0.15s;
+    height: 35px;
+}
+
+.sound-line span:nth-child(3) {
+    animation-delay: 0.3s;
+    height: 25px;
+}
+
+.sound-line span:nth-child(4) {
+    animation-delay: 0.45s;
+    height: 42px;
+}
+
+.sound-line span:nth-child(5) {
+    animation-delay: 0.6s;
+    height: 27px;
+}
+
+.sound-line strong {
+    margin-left: 12px;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    color: #7192a6;
+}
+
+@keyframes sound {
+
+    0%,
+    100% {
+        transform: scaleY(0.5);
+    }
+
+    50% {
+        transform: scaleY(1);
+    }
+}
+
+
+/* =========================================================
+   INTRO
+========================================================= */
+
+.intro-section {
+    width: min(1200px, 88%);
+
+    margin: 0 auto 120px;
+
+    display: grid;
+
+    grid-template-columns: 100px 1fr;
+
+    gap: 40px;
+
+    padding: 65px;
+
+    border-radius: var(--radius);
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255, 255, 255, 0.85),
+            rgba(227, 248, 255, 0.7)
+        );
+
+    border: 1px solid rgba(255, 255, 255, 0.9);
+
+    box-shadow: var(--shadow);
+}
+
+.intro-number {
+    font-family: "Montserrat";
+
+    font-size: 60px;
+
+    font-weight: 900;
+
+    color: #bceeff;
+}
+
+.intro-section h2 {
+    margin-bottom: 25px;
+}
+
+.intro-section p {
+    max-width: 800px;
+
+    color: var(--text-light);
+
+    line-height: 1.8;
+
+    font-size: 17px;
+}
+
+
+/* =========================================================
+   ÁGUA
+========================================================= */
+
+.water-section {
+    width: min(1200px, 88%);
+
+    margin: 0 auto 130px;
+}
+
+.section-heading {
+    max-width: 750px;
+
+    margin-bottom: 55px;
+}
+
+.section-heading h2 span,
+.scientist-content h2 span,
+.chemistry-section h2 span,
+.waste-content h2 span,
+.river-header h2 span,
+.school-content h2 span,
+.lab-title h2 span,
+.gallery-heading h2 span,
+.final-section h2 span,
+.manifesto h2 span {
+    color: #00a9dc;
+}
+
+.section-heading p {
+    margin-top: 25px;
+
+    color: var(--text-light);
+
+    line-height: 1.7;
+}
+
+.water-grid {
+    display: grid;
+
+    grid-template-columns: 1.5fr 1fr 1fr;
+
+    gap: 20px;
+}
+
+.water-card {
+    min-height: 330px;
+
+    border-radius: var(--radius);
+
+    overflow: hidden;
+
+    background: rgba(255, 255, 255, 0.72);
+
+    border: 1px solid rgba(255, 255, 255, 0.9);
+
+    box-shadow: var(--shadow);
+
+    transition: 0.4s ease;
+}
+
+.water-card:hover {
+    transform: translateY(-8px);
+}
+
+.water-card.large {
+    position: relative;
+    min-height: 450px;
+}
+
+.water-card.large img {
+    height: 100%;
+
+    position: absolute;
+    inset: 0;
+}
+
+.water-card.large::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            transparent 20%,
+            rgba(0, 32, 56, 0.9)
+        );
+}
+
+.card-content {
+    position: absolute;
+
+    z-index: 2;
+
+    left: 30px;
+    right: 30px;
+    bottom: 30px;
+
+    color: white;
+}
+
+.card-number {
+    display: block;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    color: #6ee5ff;
+
+    margin-bottom: 5px;
+}
+
+.card-content h3 {
+    font-family: "Montserrat";
+
+    font-size: 60px;
+
+    margin-bottom: 5px;
+}
+
+.card-content p {
+    line-height: 1.5;
+
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.water-card:not(.large) {
+    padding: 35px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: flex-end;
+}
+
+.icon-circle {
+    width: 60px;
+    height: 60px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 20px;
+
+    background: #e1f8ff;
+
+    font-size: 28px;
+
+    margin-bottom: auto;
+}
+
+.water-card h3 {
+    font-family: "Montserrat";
+
+    font-size: 30px;
+
+    margin-bottom: 12px;
+
+    color: var(--blue-dark);
+}
+
+.water-card p {
+    color: var(--text-light);
+
+    line-height: 1.6;
+}
+
+.blue-card {
+    background:
+        linear-gradient(
+            145deg,
+            #087dc1,
+            #063c6b
+        );
+}
+
+.blue-card h3,
+.blue-card p {
+    color: white;
+}
+
+.blue-card p {
+    opacity: 0.75;
+}
+
+.blue-card .icon-circle {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+
+/* =========================================================
+   CIENTISTA
+========================================================= */
+
+.scientist-section {
+    width: min(1200px, 88%);
+
+    margin: 0 auto 130px;
+
+    display: grid;
+
+    grid-template-columns: 0.75fr 1.25fr;
+
+    gap: 70px;
+
+    align-items: center;
+}
+
+.scientist-image {
+    position: relative;
+
+    height: 580px;
+
+    border-radius: 35px;
+
+    overflow: hidden;
+
+    background: #d9f5ff;
+
+    box-shadow: var(--shadow);
+}
+
+.scientist-image img {
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center top;
+
+    filter:
+        grayscale(100%)
+        contrast(1.05);
+}
+
+.image-caption {
+    position: absolute;
+
+    bottom: 20px;
+    left: 20px;
+
+    padding: 12px 18px;
+
+    color: white;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    border-radius: 100px;
+
+    background:
+        rgba(2, 40, 66, 0.8);
+
+    backdrop-filter: blur(10px);
+}
+
+.scientist-content h2 {
+    margin-bottom: 25px;
+}
+
+.scientist-content > p {
+    color: var(--text-light);
+
+    line-height: 1.8;
+
+    margin-bottom: 18px;
+}
+
+.quote {
+    font-family: "Montserrat";
+
+    font-size: 22px;
+
+    font-weight: 700;
+
+    color: var(--blue) !important;
+
+    padding-left: 20px;
+
+    border-left: 3px solid #4ddcff;
+}
+
+.scientist-facts {
+    margin-top: 40px;
+
+    display: flex;
+
+    gap: 30px;
+
+    flex-wrap: wrap;
+}
+
+.scientist-facts div {
+    display: flex;
+
+    flex-direction: column;
+}
+
+.scientist-facts strong {
+    font-family: "Montserrat";
+
+    font-size: 30px;
+
+    color: var(--blue-dark);
+}
+
+.scientist-facts span {
+    font-size: 11px;
+
+    color: #7891a3;
+
+    max-width: 110px;
+}
+
+
+/* =========================================================
+   QUÍMICA
+========================================================= */
+
+.chemistry-section {
+    width: 100%;
+
+    padding: 120px max(6%, calc((100vw - 1200px) / 2));
+
+    background:
+        linear-gradient(
+            135deg,
+            #eafaff,
+            #f4f0ff
+        );
+}
+
+.centered {
+    margin-left: auto;
+    margin-right: auto;
+
+    text-align: center;
+}
+
+.centered p {
+    margin-left: auto;
+    margin-right: auto;
+
+    max-width: 600px;
+}
+
+.chemistry-layout {
+    display: grid;
+
+    grid-template-columns: 1fr 1.2fr;
+
+    gap: 70px;
+
+    align-items: center;
+}
+
+.chemistry-text > p {
+    color: var(--text-light);
+
+    line-height: 1.8;
+
+    margin-bottom: 20px;
+}
+
+.info-box {
+    display: flex;
+
+    gap: 20px;
+
+    padding: 25px;
+
+    margin-bottom: 30px;
+
+    border-radius: 22px;
+
+    background: white;
+
+    box-shadow:
+        0 15px 40px rgba(48, 111, 143, 0.1);
+}
+
+.info-icon {
+    width: 50px;
+    height: 50px;
+
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 16px;
+
+    background: #e2f9ff;
+
+    font-size: 24px;
+}
+
+.info-box h3 {
+    font-family: "Montserrat";
+
+    margin-bottom: 7px;
+
+    color: var(--blue-dark);
+}
+
+.info-box p {
+    color: var(--text-light);
+
+    line-height: 1.6;
+
+    font-size: 14px;
+}
+
+.attention-box {
+    padding: 20px;
+
+    border-radius: 18px;
+
+    background:
+        rgba(104, 72, 232, 0.08);
+
+    border-left: 3px solid var(--purple);
+}
+
+.attention-box strong {
+    display: block;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    color: var(--purple);
+
+    margin-bottom: 5px;
+}
+
+.attention-box p {
+    color: #63778b;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   ESCALA PH
+========================================================= */
+
+.ph-card {
+    padding: 35px;
+
+    border-radius: 30px;
+
+    background:
+        rgba(255, 255, 255, 0.8);
+
+    border: 1px solid white;
+
+    box-shadow: var(--shadow);
+}
+
+.ph-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    color: #71889b;
+
+    margin-bottom: 25px;
+}
+
+.ph-scale {
+    display: grid;
+
+    grid-template-columns:
+        repeat(15, 1fr);
+
+    gap: 5px;
+
+    align-items: end;
+}
+
+.ph-number {
+    height: 115px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    padding: 8px 2px;
+
+    border-radius: 10px;
+
+    color: white;
+
+    transition: 0.3s ease;
+}
+
+.ph-number:hover {
+    transform: translateY(-7px);
+}
+
+.ph-number strong {
+    font-family: "Montserrat";
+
+    font-size: 12px;
+}
+
+.ph-number small {
+    font-size: 7px;
+
+    margin-top: 4px;
+
+    text-align: center;
+}
+
+.red {
+    background: #ef3f55;
+}
+
+.orange {
+    background: #ff7747;
+}
+
+.yellow {
+    background: #f4bd32;
+}
+
+.green {
+    background: #39bd78;
+}
+
+.cyan {
+    background: #26bfc5;
+}
+
+.blue {
+    background: #3585dc;
+}
+
+.purple {
+    background: #7650d7;
+}
+
+.ph-number.active {
+    box-shadow:
+        0 0 0 4px white,
+        0 0 0 6px #39bd78;
+}
+
+.ph-legend {
+    margin-top: 25px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    color: #71889b;
+}
+
+.ph-legend span {
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+
+    display: inline-block;
+
+    border-radius: 50%;
+}
+
+.dot.acid {
+    background: #ef3f55;
+}
+
+.dot.neutral {
+    background: #39bd78;
+}
+
+.dot.basic {
+    background: #7650d7;
+}
+
+
+/* =========================================================
+   DESPERDÍCIO
+========================================================= */
+
+.waste-section {
+    width: min(1200px, 88%);
+
+    margin: 130px auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 70px;
+
+    align-items: center;
+}
+
+.waste-image {
+    height: 650px;
+
+    border-radius: 35px;
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow);
+
+    position: relative;
+}
+
+.waste-image::after {
+    content: "CADA GOTA IMPORTA";
+
+    position: absolute;
+
+    bottom: 25px;
+    left: 25px;
+
+    padding: 12px 17px;
+
+    border-radius: 100px;
+
+    color: white;
+
+    font-size: 9px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    background:
+        rgba(2, 38, 63, 0.75);
+
+    backdrop-filter: blur(10px);
+}
+
+.waste-image img {
+    height: 100%;
+}
+
+.waste-content h2 {
+    margin-bottom: 25px;
+}
+
+.waste-content > p {
+    color: var(--text-light);
+
+    line-height: 1.8;
+
+    margin-bottom: 17px;
+}
+
+.waste-list {
+    margin-top: 35px;
+
+    display: grid;
+
+    gap: 15px;
+}
+
+.waste-list > div {
+    display: flex;
+
+    gap: 15px;
+
+    padding: 15px;
+
+    border-radius: 17px;
+
+    background: rgba(255, 255, 255, 0.7);
+
+    border: 1px solid rgba(255, 255, 255, 0.9);
+}
+
+.waste-list > div > span {
+    width: 35px;
+    height: 35px;
+
+    display: grid;
+    place-items: center;
+
+    flex-shrink: 0;
+
+    border-radius: 10px;
+
+    background: #e1f8ff;
+
+    color: var(--blue);
+
+    font-family: "Montserrat";
+
+    font-size: 10px;
+
+    font-weight: 800;
+}
+
+.waste-list p {
+    font-size: 13px;
+
+    color: #71889b;
+
+    line-height: 1.5;
+}
+
+.waste-list strong {
+    color: var(--blue-dark);
+}
+
+
+/* =========================================================
+   RIO
+========================================================= */
+
+.river-section {
+    width: min(1400px, 92%);
+
+    margin: 0 auto 130px;
+}
+
+.river-header {
+    display: grid;
+
+    grid-template-columns: 1fr 0.8fr;
+
+    align-items: end;
+
+    gap: 50px;
+
+    margin-bottom: 45px;
+}
+
+.river-header p {
+    color: var(--text-light);
+
+    line-height: 1.8;
+
+    padding-bottom: 7px;
+}
+
+.river-image {
+    height: 600px;
+
+    border-radius: 40px;
+
+    overflow: hidden;
+
+    position: relative;
+
+    box-shadow: var(--shadow);
+}
+
+.river-image img {
+    height: 100%;
+
+    transition: 0.7s ease;
+}
+
+.river-image:hover img {
+    transform: scale(1.04);
+}
+
+.river-location {
+    position: absolute;
+
+    left: 30px;
+    bottom: 30px;
+
+    padding: 14px 20px;
+
+    color: white;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    border-radius: 100px;
+
+    background:
+        rgba(2, 35, 58, 0.72);
+
+    backdrop-filter: blur(15px);
+}
+
+.interview-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+
+    margin-top: 20px;
+}
+
+.interview-card {
+    padding: 35px;
+
+    border-radius: 27px;
+
+    background: white;
+
+    box-shadow:
+        0 20px 50px rgba(8, 62, 94, 0.09);
+}
+
+.person {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    margin-bottom: 25px;
+}
+
+.person-avatar {
+    width: 48px;
+    height: 48px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 15px;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #10b5dc,
+            #2560c9
+        );
+
+    font-family: "Montserrat";
+
+    font-weight: 800;
+}
+
+.person-avatar.blue {
+    background:
+        linear-gradient(
+            135deg,
+            #7053e7,
+            #a06ff2
+        );
+}
+
+.person strong {
+    display: block;
+
+    color: var(--blue-dark);
+
+    font-size: 14px;
+}
+
+.person span {
+    display: block;
+
+    color: #8498a8;
+
+    font-size: 11px;
+
+    margin-top: 3px;
+}
+
+.interview-card blockquote {
+    font-family: "Montserrat";
+
+    font-size: 19px;
+
+    font-weight: 700;
+
+    line-height: 1.45;
+
+    color: var(--blue-dark);
+
+    margin-bottom: 18px;
+}
+
+.interview-card p {
+    color: var(--text-light);
+
+    line-height: 1.7;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   MEDIÇÃO
+========================================================= */
+
+.measurement-section {
+    width: 100%;
+
+    padding: 120px 6%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #062f52,
+            #075b84
+        );
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+.measurement-section::before {
+    content: "";
+
+    position: absolute;
+
+    width: 700px;
+    height: 700px;
+
+    border-radius: 50%;
+
+    right: -300px;
+    top: -300px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(0, 218, 255, 0.3),
+            transparent 70%
+        );
+}
+
+.measurement-card {
+    width: min(800px, 90%);
+
+    margin: auto;
+
+    text-align: center;
+
+    position: relative;
+    z-index: 2;
+}
+
+.measurement-icon {
+    width: 70px;
+    height: 70px;
+
+    display: grid;
+    place-items: center;
+
+    margin: 0 auto 20px;
+
+    border-radius: 22px;
+
+    background: rgba(255, 255, 255, 0.1);
+
+    font-size: 32px;
+
+    backdrop-filter: blur(10px);
+}
+
+.measurement-card .section-label {
+    color: #6ce5ff;
+}
+
+.measurement-card h2 {
+    font-family: "Montserrat";
+
+    font-size: clamp(38px, 5vw, 65px);
+
+    line-height: 1;
+
+    letter-spacing: -3px;
+
+    color: white;
+
+    margin-bottom: 25px;
+}
+
+.measurement-card h2 span {
+    color: #56ddff;
+}
+
+.measurement-card > p {
+    color: rgba(255, 255, 255, 0.7);
+
+    line-height: 1.7;
+}
+
+.measurement-result {
+    margin-top: 40px;
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    background:
+        rgba(255, 255, 255, 0.09);
+
+    border: 1px solid rgba(255, 255, 255, 0.14);
+
+    backdrop-filter: blur(15px);
+}
+
+.measurement-result small {
+    display: block;
+
+    color: #7ce7ff;
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+    font-weight: 900;
+}
+
+.measurement-result strong {
+    display: block;
+
+    font-family: "Montserrat";
+
+    color: white;
+
+    font-size: 55px;
+
+    margin: 8px 0;
+}
+
+.measurement-result span {
+    color: rgba(255, 255, 255, 0.5);
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   ÁGUA DA ESCOLA
+========================================================= */
+
+.school-water {
+    width: min(1200px, 88%);
+
+    margin: 130px auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 70px;
+
+    align-items: center;
+}
+
+.school-image {
+    height: 600px;
+
+    overflow: hidden;
+
+    border-radius: 35px;
+
+    box-shadow: var(--shadow);
+}
+
+.school-image img {
+    height: 100%;
+}
+
+.school-content h2 {
+    margin-bottom: 25px;
+}
+
+.school-content > p {
+    color: var(--text-light);
+
+    line-height: 1.8;
+
+    margin-bottom: 17px;
+}
+
+.school-result {
+    margin-top: 35px;
+
+    padding: 25px;
+
+    border-radius: 24px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #e8faff,
+            #eef1ff
+        );
+
+    border: 1px solid white;
+}
+
+.result-title {
+    font-size: 9px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    color: #658398;
+}
+
+.result-value {
+    font-family: "Montserrat";
+
+    font-size: 45px;
+
+    font-weight: 900;
+
+    color: var(--blue);
+
+    margin: 5px 0;
+}
+
+.school-result p {
+    font-size: 11px;
+
+    color: #8094a3;
+}
+
+.important-note {
+    margin-top: 15px;
+
+    padding: 20px;
+
+    border-left: 3px solid var(--purple);
+
+    background:
+        rgba(104, 72, 232, 0.06);
+
+    border-radius: 0 15px 15px 0;
+}
+
+.important-note strong {
+    color: var(--purple);
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+}
+
+.important-note p {
+    margin-top: 7px;
+
+    font-size: 12px;
+
+    color: #71889b;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   LABORATÓRIO
+========================================================= */
+
+.lab-section {
+    width: min(1200px, 88%);
+
+    margin: 0 auto 130px;
+}
+
+.lab-title {
+    text-align: center;
+
+    max-width: 700px;
+
+    margin: 0 auto 60px;
+}
+
+.lab-title h2 {
+    margin-bottom: 20px;
+}
+
+.lab-title p {
+    color: var(--text-light);
+
+    line-height: 1.7;
+}
+
+.experiment-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+.experiment-card {
+    overflow: hidden;
+
+    border-radius: 28px;
+
+    background: white;
+
+    box-shadow:
+        0 20px 55px rgba(4, 63, 94, 0.1);
+
+    transition: 0.4s ease;
+}
+
+.experiment-card:hover {
+    transform: translateY(-8px);
+}
+
+.experiment-photo {
+    height: 230px;
+
+    display: grid;
+    place-items: center;
+
+    position: relative;
+}
+
+.purple-bg {
+    background:
+        radial-gradient(
+            circle at 50% 50%,
+            #b183ff,
+            #4930a9
+        );
+}
+
+.red-bg {
+    background:
+        radial-gradient(
+            circle at 50% 50%,
+            #ff7a8d,
+            #b91f45
+        );
+}
+
+.blue-bg {
+    background:
+        radial-gradient(
+            circle at 50% 50%,
+            #6de7ff,
+            #1471bd
+        );
+}
+
+.hibiscus,
+.test-tube,
+.beaker {
+    font-size: 80px;
+
+    filter:
+        drop-shadow(
+            0 15px 20px rgba(0, 0, 0, 0.18)
+        );
+}
+
+.experiment-content {
+    padding: 28px;
+}
+
+.experiment-content > span {
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    font-weight: 900;
+
+    color: var(--blue);
+}
+
+.experiment-content h3 {
+    font-family: "Montserrat";
+
+    font-size: 23px;
+
+    margin: 8px 0 12px;
+
+    color: var(--blue-dark);
+}
+
+.experiment-content p {
+    color: var(--text-light);
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+.experiment-conclusion {
+    margin-top: 25px;
+
+    display: flex;
+
+    gap: 20px;
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #062f52,
+            #0876a8
+        );
+
+    color: white;
+}
+
+.conclusion-icon {
+    width: 55px;
+    height: 55px;
+
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 17px;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    font-size: 25px;
+}
+
+.experiment-conclusion h3 {
+    margin-bottom: 7px;
+
+    font-family: "Montserrat";
+}
+
+.experiment-conclusion p {
+    color: rgba(255, 255, 255, 0.72);
+
+    line-height: 1.6;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   CURIOSIDADES
+========================================================= */
+
+.facts-section {
+    width: min(1200px, 88%);
+
+    margin: 0 auto 130px;
+}
+
+.facts-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 15px;
+}
+
+.fact {
+    padding: 30px;
+
+    min-height: 250px;
+
+    border-radius: 25px;
+
+    background:
+        rgba(255, 255, 255, 0.75);
+
+    border: 1px solid white;
+
+    box-shadow:
+        0 15px 40px rgba(6, 68, 101, 0.07);
+
+    transition: 0.3s ease;
+}
+
+.fact:hover {
+    transform: translateY(-7px);
+
+    background: white;
+}
+
+.fact > span {
+    display: block;
+
+    font-size: 30px;
+
+    margin-bottom: 30px;
+}
+
+.fact strong {
+    display: block;
+
+    font-family: "Montserrat";
+
+    font-size: 30px;
+
+    color: var(--blue-dark);
+
+    margin-bottom: 10px;
+}
+
+.fact p {
+    color: var(--text-light);
+
+    line-height: 1.6;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   GALERIA
+========================================================= */
+
+.gallery-section {
+    width: min(1200px, 88%);
+
+    margin: 0 auto 130px;
+}
+
+.gallery-heading {
+    margin-bottom: 40px;
+}
+
+.gallery-heading h2 {
+    margin-top: 5px;
+}
+
+.gallery {
+    display: grid;
+
+    grid-template-columns:
+        1.4fr 0.8fr 0.8fr;
+
+    grid-template-rows:
+        280px 280px;
+
+    gap: 15px;
+}
+
+.gallery-item {
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 15px 40px rgba(5, 64, 95, 0.12);
+}
+
+.gallery-large {
+    grid-row: 1 / 3;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+
+    transition: 0.6s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+.gallery-item::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            transparent 50%,
+            rgba(0, 32, 54, 0.72)
+        );
+}
+
+.gallery-item span {
+    position: absolute;
+
+    z-index: 2;
+
+    left: 20px;
+    bottom: 20px;
+
+    color: white;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================================================
+   MANIFESTO
+========================================================= */
+
+.manifesto {
+    width: min(1400px, 92%);
+
+    min-height: 650px;
+
+    margin: 0 auto 130px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 40px;
+
+    display: flex;
+
+    align-items: center;
+
+    background:
+        linear-gradient(
+            120deg,
+            rgba(1, 33, 58, 0.96),
+            rgba(0, 103, 141, 0.75)
+        ),
+        url("https://images.unsplash.com/photo-1468421870903-4df1664ac249?auto=format&fit=crop&w=1800&q=90");
+
+    background-size: cover;
+
+    background-position: center;
+}
+
+.manifesto-water {
+    position: absolute;
+
+    width: 700px;
+    height: 700px;
+
+    right: -180px;
+    bottom: -350px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(65, 221, 255, 0.55),
+            transparent 70%
+        );
+
+    filter: blur(10px);
+}
+
+.manifesto-content {
+    position: relative;
+
+    z-index: 2;
+
+    width: min(750px, 80%);
+
+    margin-left: 8%;
+
+    color: white;
+}
+
+.manifesto-content .section-label {
+    color: #67e5ff;
+}
+
+.manifesto h2 {
+    color: white;
+
+    margin-bottom: 30px;
+}
+
+.manifesto h2 span {
+    color: #5ce0ff;
+}
+
+.manifesto-content > p {
+    color: rgba(255, 255, 255, 0.72);
+
+    max-width: 650px;
+
+    line-height: 1.8;
+
+    margin-bottom: 15px;
+}
+
+.manifesto-signature {
+    margin-top: 40px;
+
+    padding-top: 25px;
+
+    border-top:
+        1px solid rgba(255, 255, 255, 0.16);
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+}
+
+.manifesto-signature span {
+    font-family: "Montserrat";
+
+    font-weight: 900;
+
+    letter-spacing: 3px;
+
+    color: white;
+}
+
+.manifesto-signature small {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+
+/* =========================================================
+   FINAL
+========================================================= */
+
+.final-section {
+    width: min(950px, 88%);
+
+    margin: 0 auto 130px;
+
+    text-align: center;
+}
+
+.final-section h2 {
+    margin-bottom: 30px;
+}
+
+.final-section > p {
+    max-width: 700px;
+
+    margin: 0 auto;
+
+    color: var(--text-light);
+
+    line-height: 1.8;
+}
+
+.final-topics {
+    margin-top: 40px;
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+}
+
+.final-topics span {
+    padding: 12px 17px;
+
+    border-radius: 100px;
+
+    background: white;
+
+    border: 1px solid #e4f2f8;
+
+    color: #4c687d;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    box-shadow:
+        0 10px 30px rgba(5, 63, 93, 0.06);
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+    padding: 70px 6% 30px;
+
+    background:
+        #031d32;
+
+    color: white;
+
+    text-align: center;
+}
+
+.footer-logo {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 20px;
+
+    font-family: "Montserrat";
+
+    letter-spacing: 2px;
+}
+
+.footer-logo:first-letter {
+    color: #50dcff;
+}
+
+footer > p {
+    max-width: 500px;
+
+    margin: 20px auto;
+
+    color: rgba(255, 255, 255, 0.5);
+
+    line-height: 1.6;
+
+    font-size: 13px;
+}
+
+.footer-line {
+    width: 100%;
+
+    height: 1px;
+
+    margin: 40px 0 25px;
+
+    background:
+        rgba(255, 255, 255, 0.1);
+}
+
+.footer-bottom {
+    display: flex;
+
+    justify-content: space-between;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    color: rgba(255, 255, 255, 0.35);
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================================================
+   RESPONSIVIDADE — TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    nav {
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 650px;
+    }
+
+    .water-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .water-card.large {
+        grid-column: 1 / 3;
+    }
+
+    .scientist-section,
+    .waste-section,
+    .school-water {
+        grid-template-columns: 1fr 1fr;
+
+        gap: 35px;
+    }
+
+    .chemistry-layout {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+    }
+
+    .experiment-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .facts-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr 1fr;
+
+        grid-template-rows:
+            300px 220px 220px;
+    }
+
+    .gallery-large {
+        grid-column: 1 / 3;
+
+        grid-row: auto;
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVIDADE — CELULAR
+========================================================= */
+
+@media (max-width: 700px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    .topbar {
+        padding: 14px 17px;
+
+        margin-top: 10px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .hero {
+        width: 94%;
+
+        min-height: 650px;
+
+        margin-top: 15px;
+
+        border-radius: 28px;
+    }
+
+    .hero-content {
+        width: 86%;
+
+        margin-left: 7%;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+
+        letter-spacing: -3px;
+    }
+
+    .hero-subtitle {
+        font-size: 15px;
+    }
+
+    .hero-badge {
+        width: 80px;
+        height: 80px;
+
+        right: 20px;
+        top: 20px;
+    }
+
+    .hero-badge strong {
+        font-size: 25px;
+    }
+
+    .opening,
+    .scientist-section,
+    .waste-section,
+    .school-water {
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+    }
+
+    .opening {
+        width: 90%;
+
+        margin-bottom: 90px;
+    }
+
+    .opening-image img {
+        height: 380px;
+    }
+
+    .opening h2,
+    .section-heading h2,
+    .intro-section h2,
+    .scientist-content h2,
+    .chemistry-section h2,
+    .waste-content h2,
+    .river-header h2,
+    .school-content h2,
+    .lab-title h2,
+    .gallery-heading h2,
+    .final-section h2,
+    .manifesto h2 {
+        font-size: 39px;
+
+        letter-spacing: -2px;
+    }
+
+    .intro-section {
+        width: 90%;
+
+        grid-template-columns: 1fr;
+
+        padding: 35px;
+
+        gap: 10px;
+    }
+
+    .intro-number {
+        font-size: 35px;
+    }
+
+    .water-section,
+    .scientist-section,
+    .waste-section,
+    .school-water,
+    .lab-section,
+    .facts-section,
+    .gallery-section,
+    .final-section {
+        width: 90%;
+
+        margin-bottom: 90px;
+    }
+
+    .water-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .water-card.large {
+        grid-column: auto;
+
+        min-height: 380px;
+    }
+
+    .scientist-image,
+    .waste-image,
+    .school-image {
+        height: 420px;
+    }
+
+    .scientist-facts {
+        gap: 20px;
+    }
+
+    .chemistry-section {
+        padding: 80px 5%;
+    }
+
+    .ph-card {
+        padding: 20px 12px;
+    }
+
+    .ph-scale {
+        gap: 2px;
+    }
+
+    .ph-number {
+        height: 90px;
+    }
+
+    .ph-number strong {
+        font-size: 9px;
+    }
+
+    .ph-number small {
+        font-size: 5px;
+    }
+
+    .waste-list {
+        gap: 10px;
+    }
+
+    .river-section {
+        width: 94%;
+    }
+
+    .river-header {
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+    }
+
+    .river-image {
+        height: 430px;
+
+        border-radius: 28px;
+    }
+
+    .interview-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .measurement-section {
+        padding: 85px 5%;
+    }
+
+    .measurement-card {
+        width: 95%;
+    }
+
+    .measurement-card h2 {
+        font-size: 40px;
+    }
+
+    .measurement-result strong {
+        font-size: 45px;
+    }
+
+    .experiment-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .facts-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .fact {
+        min-height: auto;
+
+        padding: 22px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr 1fr;
+
+        grid-template-rows:
+            240px 170px 170px;
+    }
+
+    .gallery-large {
+        grid-column: 1 / 3;
+    }
+
+    .manifesto {
+        width: 94%;
+
+        min-height: 600px;
+
+        border-radius: 28px;
+    }
+
+    .manifesto-content {
+        width: 86%;
+
+        margin-left: 7%;
+    }
+
+    .manifesto-signature {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+}
+
+
+/* =========================================================
+   CELULAR PEQUENO
+========================================================= */
+
+@media (max-width: 430px) {
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero {
+        min-height: 620px;
+    }
+
+    .edition {
+        font-size: 8px;
+
+        letter-spacing: 2px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .big-question {
+        font-size: 23px;
+    }
+
+    .facts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        display: grid;
+
+        grid-template-columns: 1fr;
+
+        grid-template-rows:
+            repeat(4, 230px);
+    }
+
+    .gallery-large {
+        grid-column: auto;
+    }
+
+    .gallery-item {
+        min-height: 230px;
+    }
+
+    .ph-scale {
+        overflow-x: auto;
+
+        grid-template-columns:
+            repeat(15, 32px);
+
+        padding-bottom: 5px;
+    }
+
+    .ph-number {
+        height: 90px;
+    }
+}
+
+
+/* =========================================================
+   ACESSIBILIDADE
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+/* =========================================================
+   SELEÇÃO DE TEXTO
+========================================================= */
+
+::selection {
+    color: white;
+
+    background: #079ed0;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #e9f7fc;
+}
+
+::-webkit-scrollbar-thumb {
+    background:
+        linear-gradient(
+            #26c7ef,
+            #5365dd
+        );
+
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background:
+        linear-gradient(
+            #08a9d8,
+            #413cc2
+        );
+}
