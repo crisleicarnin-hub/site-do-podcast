@@ -2977,48 +2977,32 @@ footer > p {
         );
 }
 /* =========================================================
-   LINUS PAULING — FOTO
-   ADICIONADO AO CIENTIFICANDO
+   FOTO DE LINUS PAULING
 ========================================================= */
 
 .scientist-image {
-    position: relative;
+    position: relative !important;
+    height: 580px !important;
 
-    height: 580px;
+    border-radius: 35px !important;
+    overflow: hidden !important;
 
-    border-radius: 35px;
+    background-image:
+        url("https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Linus_Pauling_1962.jpg/640px-Linus_Pauling_1962.jpg") !important;
 
-    overflow: hidden;
+    background-size: cover !important;
+    background-position: center top !important;
 
-    background:
-        linear-gradient(
-            180deg,
-            rgba(6, 42, 73, 0.05),
-            rgba(6, 42, 73, 0.35)
-        ),
-        url("https://upload.wikimedia.org/wikipedia/commons/5/5d/Linus_Pauling_1962.jpg");
-
-    background-size: cover;
-
-    background-position: center top;
-
-    box-shadow: var(--shadow);
+    box-shadow:
+        0 25px 70px rgba(5, 64, 105, 0.12) !important;
 }
 
+/* Remove a imagem antiga do HTML caso exista */
 .scientist-image img {
-    width: 100%;
-
-    height: 100%;
-
-    object-fit: cover;
-
-    object-position: center top;
-
-    filter:
-        grayscale(100%)
-        contrast(1.05);
+    display: none !important;
 }
 
+/* Efeito escuro na parte inferior */
 .scientist-image::after {
     content: "";
 
@@ -3028,24 +3012,28 @@ footer > p {
 
     background:
         linear-gradient(
-            transparent 55%,
-            rgba(2, 35, 58, 0.65)
+            to bottom,
+            transparent 50%,
+            rgba(2, 35, 58, 0.75) 100%
         );
 
     pointer-events: none;
 }
 
-.image-caption {
+/* Legenda */
+.scientist-image .image-caption {
     position: absolute;
 
-    z-index: 2;
+    z-index: 5;
 
-    bottom: 20px;
     left: 20px;
+    bottom: 20px;
 
     padding: 12px 18px;
 
     color: white;
+
+    font-family: "DM Sans", sans-serif;
 
     font-size: 10px;
 
@@ -3056,27 +3044,20 @@ footer > p {
     border-radius: 100px;
 
     background:
-        rgba(2, 40, 66, 0.8);
+        rgba(2, 40, 66, 0.85);
 
     backdrop-filter: blur(10px);
 }
 
-/* Ajuste para celular */
-
+/* CELULAR */
 @media (max-width: 700px) {
 
     .scientist-image {
-        height: 420px;
+        height: 420px !important;
 
-        background-position: center top;
-    }
+        background-size: cover !important;
 
-}
-
-@media (max-width: 430px) {
-
-    .scientist-image {
-        height: 420px;
+        background-position: center top !important;
     }
 
 }
