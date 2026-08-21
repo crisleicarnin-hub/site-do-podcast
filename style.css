@@ -1,13 +1,3 @@
-/* =========================================================
-   CIENTIFICANDO
-   REVISTA DIGITAL SOBRE A ÁGUA
-========================================================= */
-
-
-/* =========================================================
-   RESET
-========================================================= */
-
 * {
     margin: 0;
     padding: 0;
@@ -21,6 +11,7 @@ html {
 body {
     font-family: "DM Sans", sans-serif;
     color: #102a43;
+
     background:
         radial-gradient(
             circle at 10% 10%,
@@ -42,6 +33,23 @@ body {
     overflow-x: hidden;
 }
 
+:root {
+    --blue-dark: #062a49;
+    --blue: #087ec4;
+    --blue-light: #37c7ff;
+    --cyan: #00d9ff;
+    --purple: #6848e8;
+    --green: #1ab78a;
+    --white: #ffffff;
+    --text: #102a43;
+    --text-light: #5b7287;
+
+    --shadow:
+        0 25px 70px rgba(5, 64, 105, 0.12);
+
+    --radius: 28px;
+}
+
 img {
     width: 100%;
     display: block;
@@ -60,38 +68,7 @@ a {
 
 
 /* =========================================================
-   VARIÁVEIS
-========================================================= */
-
-:root {
-
-    --blue-dark: #062a49;
-    --blue: #087ec4;
-    --blue-light: #37c7ff;
-
-    --cyan: #00d9ff;
-
-    --purple: #6848e8;
-    --purple-light: #9c7cff;
-
-    --green: #1ab78a;
-
-    --white: #ffffff;
-
-    --text: #102a43;
-    --text-light: #5b7287;
-
-    --glass: rgba(255, 255, 255, 0.68);
-
-    --shadow:
-        0 25px 70px rgba(5, 64, 105, 0.12);
-
-    --radius: 28px;
-}
-
-
-/* =========================================================
-   FUNDO DECORATIVO
+   FUNDO
 ========================================================= */
 
 .background-decoration {
@@ -112,14 +89,11 @@ a {
 .bubble-1 {
     width: 400px;
     height: 400px;
-
-    background:
-        radial-gradient(
-            circle,
-            rgba(0, 217, 255, 0.18),
-            transparent 70%
-        );
-
+    background: radial-gradient(
+        circle,
+        rgba(0, 217, 255, 0.18),
+        transparent 70%
+    );
     top: 10%;
     left: -180px;
 }
@@ -127,14 +101,11 @@ a {
 .bubble-2 {
     width: 500px;
     height: 500px;
-
-    background:
-        radial-gradient(
-            circle,
-            rgba(104, 72, 232, 0.13),
-            transparent 70%
-        );
-
+    background: radial-gradient(
+        circle,
+        rgba(104, 72, 232, 0.13),
+        transparent 70%
+    );
     top: 45%;
     right: -250px;
 }
@@ -142,14 +113,11 @@ a {
 .bubble-3 {
     width: 350px;
     height: 350px;
-
-    background:
-        radial-gradient(
-            circle,
-            rgba(26, 183, 138, 0.12),
-            transparent 70%
-        );
-
+    background: radial-gradient(
+        circle,
+        rgba(26, 183, 138, 0.12),
+        transparent 70%
+    );
     bottom: 10%;
     left: 5%;
 }
@@ -157,21 +125,18 @@ a {
 .bubble-4 {
     width: 250px;
     height: 250px;
-
-    background:
-        radial-gradient(
-            circle,
-            rgba(55, 199, 255, 0.15),
-            transparent 70%
-        );
-
+    background: radial-gradient(
+        circle,
+        rgba(55, 199, 255, 0.15),
+        transparent 70%
+    );
     top: 25%;
     right: 15%;
 }
 
 
 /* =========================================================
-   TOPBAR
+   TOPO
 ========================================================= */
 
 .topbar {
@@ -184,15 +149,14 @@ a {
 
     padding: 18px 24px;
 
-    background: rgba(255, 255, 255, 0.75);
+    background: rgba(255,255,255,.75);
     backdrop-filter: blur(20px);
 
-    border: 1px solid rgba(255, 255, 255, 0.8);
-
+    border: 1px solid rgba(255,255,255,.8);
     border-radius: 18px;
 
     box-shadow:
-        0 15px 40px rgba(4, 58, 95, 0.08);
+        0 15px 40px rgba(4,58,95,.08);
 
     position: relative;
     z-index: 10;
@@ -219,31 +183,25 @@ a {
         );
 
     border-radius: 13px;
-
     font-size: 22px;
 
     box-shadow:
-        0 8px 25px rgba(0, 174, 239, 0.28);
+        0 8px 25px rgba(0,174,239,.28);
 }
 
 .brand strong {
     display: block;
 
     font-family: "Montserrat", sans-serif;
-
     font-size: 15px;
     letter-spacing: 2px;
-
     color: var(--blue-dark);
 }
 
 .brand small {
     display: block;
-
     font-size: 10px;
-
     letter-spacing: 1.5px;
-
     color: #7390a5;
 }
 
@@ -255,15 +213,12 @@ nav {
 nav a {
     font-size: 13px;
     font-weight: 700;
-
     color: #4c687d;
-
-    transition: 0.3s ease;
+    transition: .3s;
 }
 
 nav a:hover {
     color: var(--blue);
-
     transform: translateY(-2px);
 }
 
@@ -273,13 +228,12 @@ nav a:hover {
 ========================================================= */
 
 .hero {
-    width: min(1400px, 92%);
+    width: min(1400px,92%);
     min-height: 720px;
 
     margin: 30px auto 100px;
 
     border-radius: 42px;
-
     overflow: hidden;
 
     position: relative;
@@ -290,9 +244,9 @@ nav a:hover {
     background:
         linear-gradient(
             110deg,
-            rgba(2, 35, 64, 0.95),
-            rgba(2, 83, 127, 0.72),
-            rgba(0, 166, 203, 0.28)
+            rgba(2,35,64,.95),
+            rgba(2,83,127,.72),
+            rgba(0,166,203,.28)
         ),
         url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2000&q=90");
 
@@ -300,30 +254,7 @@ nav a:hover {
     background-position: center;
 
     box-shadow:
-        0 40px 100px rgba(3, 58, 92, 0.3);
-}
-
-.hero::after {
-    content: "";
-
-    position: absolute;
-
-    width: 600px;
-    height: 600px;
-
-    right: -220px;
-    bottom: -300px;
-
-    border-radius: 50%;
-
-    background:
-        radial-gradient(
-            circle,
-            rgba(0, 218, 255, 0.42),
-            transparent 68%
-        );
-
-    filter: blur(10px);
+        0 40px 100px rgba(3,58,92,.3);
 }
 
 .hero-overlay {
@@ -333,9 +264,9 @@ nav a:hover {
     background:
         linear-gradient(
             90deg,
-            rgba(2, 28, 50, 0.88) 0%,
-            rgba(2, 51, 76, 0.58) 45%,
-            rgba(0, 0, 0, 0.05) 100%
+            rgba(2,28,50,.88),
+            rgba(2,51,76,.58),
+            rgba(0,0,0,.05)
         );
 }
 
@@ -343,8 +274,7 @@ nav a:hover {
     position: relative;
     z-index: 2;
 
-    width: min(760px, 75%);
-
+    width: min(760px,75%);
     margin-left: 8%;
 }
 
@@ -362,11 +292,10 @@ nav a:hover {
 
     padding: 10px 15px;
 
-    border: 1px solid rgba(111, 235, 255, 0.35);
-
+    border: 1px solid rgba(111,235,255,.35);
     border-radius: 100px;
 
-    background: rgba(0, 211, 255, 0.08);
+    background: rgba(0,211,255,.08);
 }
 
 .hero h1 {
@@ -374,9 +303,8 @@ nav a:hover {
 
     font-family: "Montserrat", sans-serif;
 
-    font-size: clamp(48px, 6vw, 88px);
-
-    line-height: 0.99;
+    font-size: clamp(48px,6vw,88px);
+    line-height: .99;
 
     letter-spacing: -4px;
 
@@ -385,18 +313,14 @@ nav a:hover {
 
 .hero h1 span {
     color: #56e0ff;
-
-    text-shadow:
-        0 0 30px rgba(52, 215, 255, 0.28);
 }
 
 .hero-subtitle {
     max-width: 650px;
 
-    color: rgba(255, 255, 255, 0.8);
+    color: rgba(255,255,255,.8);
 
     font-size: 18px;
-
     line-height: 1.7;
 
     margin-bottom: 35px;
@@ -421,43 +345,37 @@ nav a:hover {
     font-size: 13px;
     font-weight: 800;
 
-    transition: 0.3s ease;
+    transition: .3s;
 }
 
 .btn-primary {
     background: #54ddff;
-
     color: #053454;
 
     box-shadow:
-        0 10px 30px rgba(25, 212, 255, 0.25);
+        0 10px 30px rgba(25,212,255,.25);
 }
 
-.btn-primary:hover {
+.btn-primary:hover,
+.btn-outline:hover {
     transform: translateY(-4px);
-
-    box-shadow:
-        0 15px 40px rgba(25, 212, 255, 0.4);
 }
 
 .btn-outline {
     color: white;
 
-    border: 1px solid rgba(255, 255, 255, 0.35);
+    border: 1px solid rgba(255,255,255,.35);
 
-    background: rgba(255, 255, 255, 0.06);
+    background: rgba(255,255,255,.06);
 }
 
 .btn-outline:hover {
     background: white;
     color: #053454;
-
-    transform: translateY(-4px);
 }
 
 .hero-badge {
     position: absolute;
-
     z-index: 4;
 
     right: 55px;
@@ -476,84 +394,44 @@ nav a:hover {
 
     color: white;
 
-    border: 1px solid rgba(255, 255, 255, 0.3);
+    border: 1px solid rgba(255,255,255,.3);
 
-    background:
-        rgba(255, 255, 255, 0.08);
+    background: rgba(255,255,255,.08);
 
     backdrop-filter: blur(15px);
-
-    transform: rotate(8deg);
 }
 
-.hero-badge span {
+.hero-badge span,
+.hero-badge small {
     font-size: 8px;
     letter-spacing: 2px;
 }
 
 .hero-badge strong {
     font-family: "Montserrat";
-
     font-size: 35px;
-
     line-height: 1;
-}
-
-.hero-badge small {
-    font-size: 8px;
-    letter-spacing: 2px;
 }
 
 
 /* =========================================================
-   ABERTURA
+   PADRÕES
 ========================================================= */
 
-.opening {
-    width: min(1200px, 88%);
-
+.opening,
+.scientist-section,
+.waste-section,
+.school-water {
+    width: min(1200px,88%);
     margin: 0 auto 130px;
 
     display: grid;
 
-    grid-template-columns: 0.9fr 1.1fr;
+    grid-template-columns: 1fr 1fr;
 
     gap: 70px;
 
     align-items: center;
-}
-
-.opening-image {
-    position: relative;
-}
-
-.opening-image::before {
-    content: "";
-
-    position: absolute;
-
-    width: 120px;
-    height: 120px;
-
-    border-radius: 50%;
-
-    background: #5be4ff;
-
-    opacity: 0.25;
-
-    top: -30px;
-    left: -30px;
-
-    z-index: -1;
-}
-
-.opening-image img {
-    height: 520px;
-
-    border-radius: 35px;
-
-    box-shadow:
-        var(--shadow);
 }
 
 .section-label {
@@ -562,7 +440,6 @@ nav a:hover {
     color: var(--blue);
 
     font-size: 11px;
-
     font-weight: 900;
 
     letter-spacing: 3px;
@@ -585,7 +462,7 @@ nav a:hover {
 
     font-family: "Montserrat", sans-serif;
 
-    font-size: clamp(38px, 5vw, 65px);
+    font-size: clamp(38px,5vw,65px);
 
     line-height: 1.02;
 
@@ -598,9 +475,38 @@ nav a:hover {
     margin-bottom: 30px;
 }
 
+.opening h2 span,
+.section-heading h2 span,
+.scientist-content h2 span,
+.chemistry-section h2 span,
+.waste-content h2 span,
+.river-header h2 span,
+.school-content h2 span,
+.lab-title h2 span,
+.gallery-heading h2 span,
+.final-section h2 span,
+.manifesto h2 span {
+    color: #00a9dc;
+}
+
+
+/* =========================================================
+   ABERTURA
+========================================================= */
+
+.opening-image {
+    position: relative;
+}
+
+.opening-image img {
+    height: 520px;
+    border-radius: 35px;
+
+    box-shadow: var(--shadow);
+}
+
 .lead {
     font-size: 20px;
-
     line-height: 1.7;
 
     color: #35566d;
@@ -633,9 +539,7 @@ nav a:hover {
     margin-top: 35px;
 
     display: flex;
-
     align-items: center;
-
     gap: 5px;
 }
 
@@ -643,7 +547,6 @@ nav a:hover {
     display: block;
 
     width: 6px;
-
     height: 20px;
 
     border-radius: 10px;
@@ -654,40 +557,37 @@ nav a:hover {
 }
 
 .sound-line span:nth-child(2) {
-    animation-delay: 0.15s;
     height: 35px;
+    animation-delay: .15s;
 }
 
 .sound-line span:nth-child(3) {
-    animation-delay: 0.3s;
     height: 25px;
+    animation-delay: .3s;
 }
 
 .sound-line span:nth-child(4) {
-    animation-delay: 0.45s;
     height: 42px;
+    animation-delay: .45s;
 }
 
 .sound-line span:nth-child(5) {
-    animation-delay: 0.6s;
     height: 27px;
+    animation-delay: .6s;
 }
 
 .sound-line strong {
     margin-left: 12px;
 
     font-size: 9px;
-
     letter-spacing: 2px;
 
     color: #7192a6;
 }
 
 @keyframes sound {
-
-    0%,
-    100% {
-        transform: scaleY(0.5);
+    0%,100% {
+        transform: scaleY(.5);
     }
 
     50% {
@@ -701,8 +601,7 @@ nav a:hover {
 ========================================================= */
 
 .intro-section {
-    width: min(1200px, 88%);
-
+    width: min(1200px,88%);
     margin: 0 auto 120px;
 
     display: grid;
@@ -718,11 +617,11 @@ nav a:hover {
     background:
         linear-gradient(
             135deg,
-            rgba(255, 255, 255, 0.85),
-            rgba(227, 248, 255, 0.7)
+            rgba(255,255,255,.85),
+            rgba(227,248,255,.7)
         );
 
-    border: 1px solid rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255,255,255,.9);
 
     box-shadow: var(--shadow);
 }
@@ -731,7 +630,6 @@ nav a:hover {
     font-family: "Montserrat";
 
     font-size: 60px;
-
     font-weight: 900;
 
     color: #bceeff;
@@ -757,28 +655,13 @@ nav a:hover {
 ========================================================= */
 
 .water-section {
-    width: min(1200px, 88%);
-
+    width: min(1200px,88%);
     margin: 0 auto 130px;
 }
 
 .section-heading {
     max-width: 750px;
-
     margin-bottom: 55px;
-}
-
-.section-heading h2 span,
-.scientist-content h2 span,
-.chemistry-section h2 span,
-.waste-content h2 span,
-.river-header h2 span,
-.school-content h2 span,
-.lab-title h2 span,
-.gallery-heading h2 span,
-.final-section h2 span,
-.manifesto h2 span {
-    color: #00a9dc;
 }
 
 .section-heading p {
@@ -804,13 +687,13 @@ nav a:hover {
 
     overflow: hidden;
 
-    background: rgba(255, 255, 255, 0.72);
+    background: rgba(255,255,255,.72);
 
-    border: 1px solid rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255,255,255,.9);
 
     box-shadow: var(--shadow);
 
-    transition: 0.4s ease;
+    transition: .4s;
 }
 
 .water-card:hover {
@@ -838,7 +721,7 @@ nav a:hover {
     background:
         linear-gradient(
             transparent 20%,
-            rgba(0, 32, 56, 0.9)
+            rgba(0,32,56,.9)
         );
 }
 
@@ -858,7 +741,6 @@ nav a:hover {
     display: block;
 
     font-size: 10px;
-
     letter-spacing: 2px;
 
     color: #6ee5ff;
@@ -868,7 +750,6 @@ nav a:hover {
 
 .card-content h3 {
     font-family: "Montserrat";
-
     font-size: 60px;
 
     margin-bottom: 5px;
@@ -876,17 +757,14 @@ nav a:hover {
 
 .card-content p {
     line-height: 1.5;
-
-    color: rgba(255, 255, 255, 0.8);
+    color: rgba(255,255,255,.8);
 }
 
 .water-card:not(.large) {
     padding: 35px;
 
     display: flex;
-
     flex-direction: column;
-
     justify-content: flex-end;
 }
 
@@ -918,7 +796,6 @@ nav a:hover {
 
 .water-card p {
     color: var(--text-light);
-
     line-height: 1.6;
 }
 
@@ -937,30 +814,20 @@ nav a:hover {
 }
 
 .blue-card p {
-    opacity: 0.75;
+    opacity: .75;
 }
 
 .blue-card .icon-circle {
-    background: rgba(255, 255, 255, 0.12);
+    background: rgba(255,255,255,.12);
 }
 
 
 /* =========================================================
-   CIENTISTA
+   CIENTISTA — LINUS PAULING
 ========================================================= */
 
 .scientist-section {
-    width: min(1200px, 88%);
-
-    margin: 0 auto 130px;
-
-    display: grid;
-
-    grid-template-columns: 0.75fr 1.25fr;
-
-    gap: 70px;
-
-    align-items: center;
+    grid-template-columns: .75fr 1.25fr;
 }
 
 .scientist-image {
@@ -978,7 +845,10 @@ nav a:hover {
 }
 
 .scientist-image img {
+    width: 100%;
     height: 100%;
+
+    display: block;
 
     object-fit: cover;
 
@@ -992,6 +862,8 @@ nav a:hover {
 .image-caption {
     position: absolute;
 
+    z-index: 5;
+
     bottom: 20px;
     left: 20px;
 
@@ -1000,7 +872,6 @@ nav a:hover {
     color: white;
 
     font-size: 10px;
-
     font-weight: 900;
 
     letter-spacing: 2px;
@@ -1008,7 +879,7 @@ nav a:hover {
     border-radius: 100px;
 
     background:
-        rgba(2, 40, 66, 0.8);
+        rgba(2,40,66,.8);
 
     backdrop-filter: blur(10px);
 }
@@ -1051,7 +922,6 @@ nav a:hover {
 
 .scientist-facts div {
     display: flex;
-
     flex-direction: column;
 }
 
@@ -1079,7 +949,7 @@ nav a:hover {
 .chemistry-section {
     width: 100%;
 
-    padding: 120px max(6%, calc((100vw - 1200px) / 2));
+    padding: 120px max(6%,calc((100vw - 1200px)/2));
 
     background:
         linear-gradient(
@@ -1092,7 +962,6 @@ nav a:hover {
 .centered {
     margin-left: auto;
     margin-right: auto;
-
     text-align: center;
 }
 
@@ -1135,7 +1004,7 @@ nav a:hover {
     background: white;
 
     box-shadow:
-        0 15px 40px rgba(48, 111, 143, 0.1);
+        0 15px 40px rgba(48,111,143,.1);
 }
 
 .info-icon {
@@ -1176,7 +1045,7 @@ nav a:hover {
     border-radius: 18px;
 
     background:
-        rgba(104, 72, 232, 0.08);
+        rgba(104,72,232,.08);
 
     border-left: 3px solid var(--purple);
 }
@@ -1203,7 +1072,7 @@ nav a:hover {
 
 
 /* =========================================================
-   ESCALA PH
+   PH
 ========================================================= */
 
 .ph-card {
@@ -1212,7 +1081,7 @@ nav a:hover {
     border-radius: 30px;
 
     background:
-        rgba(255, 255, 255, 0.8);
+        rgba(255,255,255,.8);
 
     border: 1px solid white;
 
@@ -1239,7 +1108,7 @@ nav a:hover {
     display: grid;
 
     grid-template-columns:
-        repeat(15, 1fr);
+        repeat(15,1fr);
 
     gap: 5px;
 
@@ -1254,7 +1123,6 @@ nav a:hover {
     flex-direction: column;
 
     align-items: center;
-
     justify-content: flex-end;
 
     padding: 8px 2px;
@@ -1263,7 +1131,7 @@ nav a:hover {
 
     color: white;
 
-    transition: 0.3s ease;
+    transition: .3s;
 }
 
 .ph-number:hover {
@@ -1272,7 +1140,6 @@ nav a:hover {
 
 .ph-number strong {
     font-family: "Montserrat";
-
     font-size: 12px;
 }
 
@@ -1284,33 +1151,13 @@ nav a:hover {
     text-align: center;
 }
 
-.red {
-    background: #ef3f55;
-}
-
-.orange {
-    background: #ff7747;
-}
-
-.yellow {
-    background: #f4bd32;
-}
-
-.green {
-    background: #39bd78;
-}
-
-.cyan {
-    background: #26bfc5;
-}
-
-.blue {
-    background: #3585dc;
-}
-
-.purple {
-    background: #7650d7;
-}
+.red { background:#ef3f55; }
+.orange { background:#ff7747; }
+.yellow { background:#f4bd32; }
+.green { background:#39bd78; }
+.cyan { background:#26bfc5; }
+.blue { background:#3585dc; }
+.purple { background:#7650d7; }
 
 .ph-number.active {
     box-shadow:
@@ -1349,36 +1196,14 @@ nav a:hover {
     border-radius: 50%;
 }
 
-.dot.acid {
-    background: #ef3f55;
-}
-
-.dot.neutral {
-    background: #39bd78;
-}
-
-.dot.basic {
-    background: #7650d7;
-}
+.dot.acid { background:#ef3f55; }
+.dot.neutral { background:#39bd78; }
+.dot.basic { background:#7650d7; }
 
 
 /* =========================================================
    DESPERDÍCIO
 ========================================================= */
-
-.waste-section {
-    width: min(1200px, 88%);
-
-    margin: 130px auto;
-
-    display: grid;
-
-    grid-template-columns: 1fr 1fr;
-
-    gap: 70px;
-
-    align-items: center;
-}
 
 .waste-image {
     height: 650px;
@@ -1390,6 +1215,10 @@ nav a:hover {
     box-shadow: var(--shadow);
 
     position: relative;
+}
+
+.waste-image img {
+    height: 100%;
 }
 
 .waste-image::after {
@@ -1407,19 +1236,14 @@ nav a:hover {
     color: white;
 
     font-size: 9px;
-
     font-weight: 900;
 
     letter-spacing: 2px;
 
     background:
-        rgba(2, 38, 63, 0.75);
+        rgba(2,38,63,.75);
 
     backdrop-filter: blur(10px);
-}
-
-.waste-image img {
-    height: 100%;
 }
 
 .waste-content h2 {
@@ -1451,9 +1275,9 @@ nav a:hover {
 
     border-radius: 17px;
 
-    background: rgba(255, 255, 255, 0.7);
+    background: rgba(255,255,255,.7);
 
-    border: 1px solid rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255,255,255,.9);
 }
 
 .waste-list > div > span {
@@ -1474,7 +1298,6 @@ nav a:hover {
     font-family: "Montserrat";
 
     font-size: 10px;
-
     font-weight: 800;
 }
 
@@ -1496,7 +1319,7 @@ nav a:hover {
 ========================================================= */
 
 .river-section {
-    width: min(1400px, 92%);
+    width: min(1400px,92%);
 
     margin: 0 auto 130px;
 }
@@ -1504,7 +1327,7 @@ nav a:hover {
 .river-header {
     display: grid;
 
-    grid-template-columns: 1fr 0.8fr;
+    grid-template-columns: 1fr .8fr;
 
     align-items: end;
 
@@ -1536,7 +1359,7 @@ nav a:hover {
 .river-image img {
     height: 100%;
 
-    transition: 0.7s ease;
+    transition: .7s;
 }
 
 .river-image:hover img {
@@ -1554,7 +1377,6 @@ nav a:hover {
     color: white;
 
     font-size: 10px;
-
     font-weight: 900;
 
     letter-spacing: 2px;
@@ -1562,7 +1384,7 @@ nav a:hover {
     border-radius: 100px;
 
     background:
-        rgba(2, 35, 58, 0.72);
+        rgba(2,35,58,.72);
 
     backdrop-filter: blur(15px);
 }
@@ -1585,7 +1407,7 @@ nav a:hover {
     background: white;
 
     box-shadow:
-        0 20px 50px rgba(8, 62, 94, 0.09);
+        0 20px 50px rgba(8,62,94,.09);
 }
 
 .person {
@@ -1617,7 +1439,6 @@ nav a:hover {
         );
 
     font-family: "Montserrat";
-
     font-weight: 800;
 }
 
@@ -1652,7 +1473,6 @@ nav a:hover {
     font-family: "Montserrat";
 
     font-size: 19px;
-
     font-weight: 700;
 
     line-height: 1.45;
@@ -1692,29 +1512,8 @@ nav a:hover {
     overflow: hidden;
 }
 
-.measurement-section::before {
-    content: "";
-
-    position: absolute;
-
-    width: 700px;
-    height: 700px;
-
-    border-radius: 50%;
-
-    right: -300px;
-    top: -300px;
-
-    background:
-        radial-gradient(
-            circle,
-            rgba(0, 218, 255, 0.3),
-            transparent 70%
-        );
-}
-
 .measurement-card {
-    width: min(800px, 90%);
+    width: min(800px,90%);
 
     margin: auto;
 
@@ -1735,7 +1534,7 @@ nav a:hover {
 
     border-radius: 22px;
 
-    background: rgba(255, 255, 255, 0.1);
+    background: rgba(255,255,255,.1);
 
     font-size: 32px;
 
@@ -1749,7 +1548,7 @@ nav a:hover {
 .measurement-card h2 {
     font-family: "Montserrat";
 
-    font-size: clamp(38px, 5vw, 65px);
+    font-size: clamp(38px,5vw,65px);
 
     line-height: 1;
 
@@ -1765,7 +1564,7 @@ nav a:hover {
 }
 
 .measurement-card > p {
-    color: rgba(255, 255, 255, 0.7);
+    color: rgba(255,255,255,.7);
 
     line-height: 1.7;
 }
@@ -1777,10 +1576,9 @@ nav a:hover {
 
     border-radius: 25px;
 
-    background:
-        rgba(255, 255, 255, 0.09);
+    background: rgba(255,255,255,.09);
 
-    border: 1px solid rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255,255,255,.14);
 
     backdrop-filter: blur(15px);
 }
@@ -1810,29 +1608,15 @@ nav a:hover {
 }
 
 .measurement-result span {
-    color: rgba(255, 255, 255, 0.5);
+    color: rgba(255,255,255,.5);
 
     font-size: 11px;
 }
 
 
 /* =========================================================
-   ÁGUA DA ESCOLA
+   ESCOLA
 ========================================================= */
-
-.school-water {
-    width: min(1200px, 88%);
-
-    margin: 130px auto;
-
-    display: grid;
-
-    grid-template-columns: 1fr 1fr;
-
-    gap: 70px;
-
-    align-items: center;
-}
 
 .school-image {
     height: 600px;
@@ -1913,7 +1697,7 @@ nav a:hover {
     border-left: 3px solid var(--purple);
 
     background:
-        rgba(104, 72, 232, 0.06);
+        rgba(104,72,232,.06);
 
     border-radius: 0 15px 15px 0;
 }
@@ -1942,7 +1726,7 @@ nav a:hover {
 ========================================================= */
 
 .lab-section {
-    width: min(1200px, 88%);
+    width: min(1200px,88%);
 
     margin: 0 auto 130px;
 }
@@ -1968,7 +1752,7 @@ nav a:hover {
 .experiment-grid {
     display: grid;
 
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3,1fr);
 
     gap: 20px;
 }
@@ -1981,9 +1765,9 @@ nav a:hover {
     background: white;
 
     box-shadow:
-        0 20px 55px rgba(4, 63, 94, 0.1);
+        0 20px 55px rgba(4,63,94,.1);
 
-    transition: 0.4s ease;
+    transition: .4s;
 }
 
 .experiment-card:hover {
@@ -1995,14 +1779,12 @@ nav a:hover {
 
     display: grid;
     place-items: center;
-
-    position: relative;
 }
 
 .purple-bg {
     background:
         radial-gradient(
-            circle at 50% 50%,
+            circle,
             #b183ff,
             #4930a9
         );
@@ -2011,7 +1793,7 @@ nav a:hover {
 .red-bg {
     background:
         radial-gradient(
-            circle at 50% 50%,
+            circle,
             #ff7a8d,
             #b91f45
         );
@@ -2020,21 +1802,14 @@ nav a:hover {
 .blue-bg {
     background:
         radial-gradient(
-            circle at 50% 50%,
+            circle,
             #6de7ff,
             #1471bd
         );
 }
 
-.hibiscus,
-.test-tube,
-.beaker {
+.experiment-photo {
     font-size: 80px;
-
-    filter:
-        drop-shadow(
-            0 15px 20px rgba(0, 0, 0, 0.18)
-        );
 }
 
 .experiment-content {
@@ -2101,7 +1876,7 @@ nav a:hover {
 
     border-radius: 17px;
 
-    background: rgba(255, 255, 255, 0.12);
+    background: rgba(255,255,255,.12);
 
     font-size: 25px;
 }
@@ -2113,7 +1888,7 @@ nav a:hover {
 }
 
 .experiment-conclusion p {
-    color: rgba(255, 255, 255, 0.72);
+    color: rgba(255,255,255,.72);
 
     line-height: 1.6;
 
@@ -2126,7 +1901,7 @@ nav a:hover {
 ========================================================= */
 
 .facts-section {
-    width: min(1200px, 88%);
+    width: min(1200px,88%);
 
     margin: 0 auto 130px;
 }
@@ -2135,7 +1910,7 @@ nav a:hover {
     display: grid;
 
     grid-template-columns:
-        repeat(4, 1fr);
+        repeat(4,1fr);
 
     gap: 15px;
 }
@@ -2148,19 +1923,18 @@ nav a:hover {
     border-radius: 25px;
 
     background:
-        rgba(255, 255, 255, 0.75);
+        rgba(255,255,255,.75);
 
     border: 1px solid white;
 
     box-shadow:
-        0 15px 40px rgba(6, 68, 101, 0.07);
+        0 15px 40px rgba(6,68,101,.07);
 
-    transition: 0.3s ease;
+    transition: .3s;
 }
 
 .fact:hover {
     transform: translateY(-7px);
-
     background: white;
 }
 
@@ -2198,7 +1972,7 @@ nav a:hover {
 ========================================================= */
 
 .gallery-section {
-    width: min(1200px, 88%);
+    width: min(1200px,88%);
 
     margin: 0 auto 130px;
 }
@@ -2215,7 +1989,7 @@ nav a:hover {
     display: grid;
 
     grid-template-columns:
-        1.4fr 0.8fr 0.8fr;
+        1.4fr .8fr .8fr;
 
     grid-template-rows:
         280px 280px;
@@ -2231,7 +2005,7 @@ nav a:hover {
     border-radius: 24px;
 
     box-shadow:
-        0 15px 40px rgba(5, 64, 95, 0.12);
+        0 15px 40px rgba(5,64,95,.12);
 }
 
 .gallery-large {
@@ -2242,7 +2016,7 @@ nav a:hover {
     width: 100%;
     height: 100%;
 
-    transition: 0.6s ease;
+    transition: .6s;
 }
 
 .gallery-item:hover img {
@@ -2259,7 +2033,7 @@ nav a:hover {
     background:
         linear-gradient(
             transparent 50%,
-            rgba(0, 32, 54, 0.72)
+            rgba(0,32,54,.72)
         );
 }
 
@@ -2286,7 +2060,7 @@ nav a:hover {
 ========================================================= */
 
 .manifesto {
-    width: min(1400px, 92%);
+    width: min(1400px,92%);
 
     min-height: 650px;
 
@@ -2305,8 +2079,8 @@ nav a:hover {
     background:
         linear-gradient(
             120deg,
-            rgba(1, 33, 58, 0.96),
-            rgba(0, 103, 141, 0.75)
+            rgba(1,33,58,.96),
+            rgba(0,103,141,.75)
         ),
         url("https://images.unsplash.com/photo-1468421870903-4df1664ac249?auto=format&fit=crop&w=1800&q=90");
 
@@ -2315,33 +2089,12 @@ nav a:hover {
     background-position: center;
 }
 
-.manifesto-water {
-    position: absolute;
-
-    width: 700px;
-    height: 700px;
-
-    right: -180px;
-    bottom: -350px;
-
-    border-radius: 50%;
-
-    background:
-        radial-gradient(
-            circle,
-            rgba(65, 221, 255, 0.55),
-            transparent 70%
-        );
-
-    filter: blur(10px);
-}
-
 .manifesto-content {
     position: relative;
 
     z-index: 2;
 
-    width: min(750px, 80%);
+    width: min(750px,80%);
 
     margin-left: 8%;
 
@@ -2358,12 +2111,8 @@ nav a:hover {
     margin-bottom: 30px;
 }
 
-.manifesto h2 span {
-    color: #5ce0ff;
-}
-
 .manifesto-content > p {
-    color: rgba(255, 255, 255, 0.72);
+    color: rgba(255,255,255,.72);
 
     max-width: 650px;
 
@@ -2378,7 +2127,7 @@ nav a:hover {
     padding-top: 25px;
 
     border-top:
-        1px solid rgba(255, 255, 255, 0.16);
+        1px solid rgba(255,255,255,.16);
 
     display: flex;
 
@@ -2398,7 +2147,7 @@ nav a:hover {
 }
 
 .manifesto-signature small {
-    color: rgba(255, 255, 255, 0.5);
+    color: rgba(255,255,255,.5);
 }
 
 
@@ -2407,7 +2156,7 @@ nav a:hover {
 ========================================================= */
 
 .final-section {
-    width: min(950px, 88%);
+    width: min(950px,88%);
 
     margin: 0 auto 130px;
 
@@ -2456,7 +2205,7 @@ nav a:hover {
     font-weight: 700;
 
     box-shadow:
-        0 10px 30px rgba(5, 63, 93, 0.06);
+        0 10px 30px rgba(5,63,93,.06);
 }
 
 
@@ -2467,8 +2216,7 @@ nav a:hover {
 footer {
     padding: 70px 6% 30px;
 
-    background:
-        #031d32;
+    background: #031d32;
 
     color: white;
 
@@ -2479,7 +2227,6 @@ footer {
     display: flex;
 
     justify-content: center;
-
     align-items: center;
 
     gap: 10px;
@@ -2491,16 +2238,12 @@ footer {
     letter-spacing: 2px;
 }
 
-.footer-logo:first-letter {
-    color: #50dcff;
-}
-
 footer > p {
     max-width: 500px;
 
     margin: 20px auto;
 
-    color: rgba(255, 255, 255, 0.5);
+    color: rgba(255,255,255,.5);
 
     line-height: 1.6;
 
@@ -2515,7 +2258,7 @@ footer > p {
     margin: 40px 0 25px;
 
     background:
-        rgba(255, 255, 255, 0.1);
+        rgba(255,255,255,.1);
 }
 
 .footer-bottom {
@@ -2527,7 +2270,7 @@ footer > p {
 
     margin: auto;
 
-    color: rgba(255, 255, 255, 0.35);
+    color: rgba(255,255,255,.35);
 
     font-size: 9px;
 
@@ -2536,10 +2279,10 @@ footer > p {
 
 
 /* =========================================================
-   RESPONSIVIDADE — TABLET
+   RESPONSIVO
 ========================================================= */
 
-@media (max-width: 1000px) {
+@media (max-width:1000px) {
 
     nav {
         gap: 15px;
@@ -2561,13 +2304,11 @@ footer > p {
     .waste-section,
     .school-water {
         grid-template-columns: 1fr 1fr;
-
         gap: 35px;
     }
 
     .chemistry-layout {
         grid-template-columns: 1fr;
-
         gap: 40px;
     }
 
@@ -2588,30 +2329,20 @@ footer > p {
 
     .gallery-large {
         grid-column: 1 / 3;
-
         grid-row: auto;
     }
 }
 
 
-/* =========================================================
-   RESPONSIVIDADE — CELULAR
-========================================================= */
+@media (max-width:700px) {
 
-@media (max-width: 700px) {
-
-    body {
-        font-size: 14px;
+    nav {
+        display: none;
     }
 
     .topbar {
         padding: 14px 17px;
-
         margin-top: 10px;
-    }
-
-    nav {
-        display: none;
     }
 
     .hero {
@@ -2626,13 +2357,11 @@ footer > p {
 
     .hero-content {
         width: 86%;
-
         margin-left: 7%;
     }
 
     .hero h1 {
         font-size: 48px;
-
         letter-spacing: -3px;
     }
 
@@ -2663,7 +2392,6 @@ footer > p {
 
     .opening {
         width: 90%;
-
         margin-bottom: 90px;
     }
 
@@ -2684,7 +2412,6 @@ footer > p {
     .final-section h2,
     .manifesto h2 {
         font-size: 39px;
-
         letter-spacing: -2px;
     }
 
@@ -2721,7 +2448,6 @@ footer > p {
 
     .water-card.large {
         grid-column: auto;
-
         min-height: 380px;
     }
 
@@ -2759,23 +2485,17 @@ footer > p {
         font-size: 5px;
     }
 
-    .waste-list {
-        gap: 10px;
-    }
-
     .river-section {
         width: 94%;
     }
 
     .river-header {
         grid-template-columns: 1fr;
-
         gap: 15px;
     }
 
     .river-image {
         height: 430px;
-
         border-radius: 28px;
     }
 
@@ -2809,7 +2529,6 @@ footer > p {
 
     .fact {
         min-height: auto;
-
         padding: 22px;
     }
 
@@ -2834,29 +2553,22 @@ footer > p {
 
     .manifesto-content {
         width: 86%;
-
         margin-left: 7%;
     }
 
     .manifesto-signature {
         flex-direction: column;
-
         align-items: flex-start;
     }
 
     .footer-bottom {
         flex-direction: column;
-
         gap: 15px;
     }
 }
 
 
-/* =========================================================
-   CELULAR PEQUENO
-========================================================= */
-
-@media (max-width: 430px) {
+@media (max-width:430px) {
 
     .hero h1 {
         font-size: 42px;
@@ -2868,7 +2580,6 @@ footer > p {
 
     .edition {
         font-size: 8px;
-
         letter-spacing: 2px;
     }
 
@@ -2885,12 +2596,9 @@ footer > p {
     }
 
     .gallery {
-        display: grid;
-
         grid-template-columns: 1fr;
-
         grid-template-rows:
-            repeat(4, 230px);
+            repeat(4,230px);
     }
 
     .gallery-large {
@@ -2905,22 +2613,14 @@ footer > p {
         overflow-x: auto;
 
         grid-template-columns:
-            repeat(15, 32px);
+            repeat(15,32px);
 
         padding-bottom: 5px;
-    }
-
-    .ph-number {
-        height: 90px;
     }
 }
 
 
-/* =========================================================
-   ACESSIBILIDADE
-========================================================= */
-
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion:reduce) {
 
     html {
         scroll-behavior: auto;
@@ -2929,27 +2629,17 @@ footer > p {
     *,
     *::before,
     *::after {
-        animation-duration: 0.01ms !important;
+        animation-duration: .01ms !important;
         animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
+        transition-duration: .01ms !important;
     }
 }
 
 
-/* =========================================================
-   SELEÇÃO DE TEXTO
-========================================================= */
-
 ::selection {
     color: white;
-
     background: #079ed0;
 }
-
-
-/* =========================================================
-   SCROLLBAR
-========================================================= */
 
 ::-webkit-scrollbar {
     width: 10px;
@@ -2969,95 +2659,4 @@ footer > p {
     border-radius: 20px;
 }
 
-::-webkit-scrollbar-thumb:hover {
-    background:
-        linear-gradient(
-            #08a9d8,
-            #413cc2
-        );
-}
-/* =========================================================
-   FOTO DE LINUS PAULING
-========================================================= */
 
-.scientist-image {
-    position: relative !important;
-    height: 580px !important;
-
-    border-radius: 35px !important;
-    overflow: hidden !important;
-
-    background-image:
-        url("https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Linus_Pauling_1962.jpg/640px-Linus_Pauling_1962.jpg") !important;
-
-    background-size: cover !important;
-    background-position: center top !important;
-
-    box-shadow:
-        0 25px 70px rgba(5, 64, 105, 0.12) !important;
-}
-
-/* Remove a imagem antiga do HTML caso exista */
-.scientist-image img {
-    display: none !important;
-}
-
-/* Efeito escuro na parte inferior */
-.scientist-image::after {
-    content: "";
-
-    position: absolute;
-
-    inset: 0;
-
-    background:
-        linear-gradient(
-            to bottom,
-            transparent 50%,
-            rgba(2, 35, 58, 0.75) 100%
-        );
-
-    pointer-events: none;
-}
-
-/* Legenda */
-.scientist-image .image-caption {
-    position: absolute;
-
-    z-index: 5;
-
-    left: 20px;
-    bottom: 20px;
-
-    padding: 12px 18px;
-
-    color: white;
-
-    font-family: "DM Sans", sans-serif;
-
-    font-size: 10px;
-
-    font-weight: 900;
-
-    letter-spacing: 2px;
-
-    border-radius: 100px;
-
-    background:
-        rgba(2, 40, 66, 0.85);
-
-    backdrop-filter: blur(10px);
-}
-
-/* CELULAR */
-@media (max-width: 700px) {
-
-    .scientist-image {
-        height: 420px !important;
-
-        background-size: cover !important;
-
-        background-position: center top !important;
-    }
-
-}
